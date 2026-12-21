@@ -1,0 +1,24 @@
+{
+  "name": "lets-focus-backend",
+  "version": "1.0.0",
+  "description": "Backend for the Let's Focus Smart Planner",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "lets-focus",
+    "planner",
+    "gemini"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "express": "^5.0.0",
+    "multer": "^2.0.0"
+  }
+}
